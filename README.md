@@ -2,7 +2,22 @@
 
 A small, responsive QR code generator that runs in your browser. Turn a website URL or plain text into a QR code, customize its appearance, and download it as a PNG.
 
-**Hosted GetToolara tool:** https://gettoolara.com/tools/qr-generator
+**GetToolara website:** https://gettoolara.com/
+
+**Hosted QR tool:** https://gettoolara.com/tools/qr-generator
+
+## Explore all GetToolara tools
+
+This repository contains a standalone QR code utility. The GetToolara website also provides these other free browser tools:
+
+| Tool | What it does | Open tool |
+| --- | --- | --- |
+| Smart QR Studio | Create QR codes for websites, WhatsApp, Wi-Fi, contacts, social profiles, and payment requests | https://gettoolara.com/tools/qr-generator |
+| WhatsApp QR Code Generator | Create a QR code that opens a WhatsApp chat, with an optional pre-filled message | https://gettoolara.com/tools/whatsapp-qr-generator |
+| Smart UTM Builder | Build campaign URLs with UTM tracking parameters | https://gettoolara.com/tools/utm-builder |
+| Invoice & Quotation Studio | Create invoices and quotations with automatic calculations and PDF downloads | https://gettoolara.com/tools/invoice-generator |
+
+Browse the complete directory: https://gettoolara.com/tools
 
 ## Features
 
